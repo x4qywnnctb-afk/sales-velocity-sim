@@ -1,5 +1,5 @@
-pandas
-numpy
 streamlit
+pandas
 plotly
 statsmodels
+altair<5
